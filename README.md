@@ -2,6 +2,10 @@
 
 I'm a cybersecurity student at Brigham Young University–Idaho, expecting to graduate in July 2027. I'm building hands-on experience in security operations, network security, and incident response, and I'm interested in cybersecurity internships and entry-level opportunities.
 
+## Personal career workspace
+
+[CyberTrack — Internship and Job Search Dashboard](https://cybertrack-paul-career.exquisitetune16.chatgpt.site) *(private, sign-in required)*
+
 ## What I'm working on
 
 - **SOC investigations:** Reviewing alerts and network activity with Security Onion and Zeek. My public case studies are sanitized to protect client information.
@@ -22,7 +26,3 @@ Security Onion · Zeek · Suricata · Splunk · Linux · Bash · Palo Alto · Fo
 **Certification:** Practical SOC Analyst Associate (PSAA), TCM Security
 
 [My website](https://paulagyare.github.io/web_page/) · [LinkedIn](https://www.linkedin.com/in/paul-agyare-14183a1b8/)
-
-## Personal career workspace
-
-[CyberTrack — Internship and Job Search Dashboard](https://cybertrack-paul-career.exquisitetune16.chatgpt.site) *(private, sign-in required)*
