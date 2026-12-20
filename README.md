@@ -22,3 +22,7 @@ Security Onion · Zeek · Suricata · Splunk · Linux · Bash · Palo Alto · Fo
 **Certification:** Practical SOC Analyst Associate (PSAA), TCM Security
 
 [My website](https://paulagyare.github.io/web_page/) · [LinkedIn](https://www.linkedin.com/in/paul-agyare-14183a1b8/)
+
+## Personal career workspace
+
+[CyberTrack — Internship and Job Search Dashboard](https://cybertrack-paul-career.exquisitetune16.chatgpt.site) *(private, sign-in required)*
