@@ -4,7 +4,7 @@ I'm a cybersecurity student at Brigham Young University–Idaho, expecting to gr
 
 ## Personal career workspace
 
-[CyberTrack — Internship and Job Search Dashboard](https://cybertrack-paul-career.exquisitetune16.chatgpt.site) *(private, sign-in required)*
+[CyberTrack — Internship and Job Search Dashboard](https://cybertrack-paul.vercel.app) *(private workspace, independent email login)*
 
 ## What I'm working on
 
